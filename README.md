@@ -12,11 +12,11 @@ This dashboard analyzes footwear sales performance across four e-commerce market
 
 ## 📊 Dashboard Preview
 ### Page 1
-![Dashboard1](Dashboard Preview/page1.png)
+![Dashboard1]("Dashboard Preview/page1.png")
 ### Page 2
-![Dashboard1](Dashboard Preview/page2.png)
+![Dashboard1]("Dashboard Preview/page2.png")
 
-**Live Dashboard:** [View Footwear Sales Dashboard]((https://datastudio.google.com/reporting/951a225d-a602-4aba-ba2c-d8408be367ad))
+**Live Dashboard:** [View Footwear Sales Dashboard](https://datastudio.google.com/reporting/951a225d-a602-4aba-ba2c-d8408be367ad)
 
 ## 🔎 Key Insights
 - **Total Revenue:** Generated approximately Rp3.02 billion in revenue from 3,126 orders during March 2025.
