@@ -12,9 +12,9 @@ This dashboard analyzes footwear sales performance across four e-commerce market
 
 ## 📊 Dashboard Preview
 ### Page 1
-![Dashboard1](Dashboard%20Preview/page1.png)
+![Dashboard1](Dashboard%20Preview/page1.jpg)
 ### Page 2
-![Dashboard1](Dashboard%20Preview/page2.png)
+![Dashboard2](Dashboard%20Preview/page2.jpg)
 
 **Live Dashboard:** [View Footwear Sales Dashboard](https://datastudio.google.com/reporting/951a225d-a602-4aba-ba2c-d8408be367ad)
 
